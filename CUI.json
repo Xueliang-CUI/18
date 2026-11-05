@@ -356,13 +356,12 @@
       }
      },
      {
-       "key": "永夜",
-       "name": "👑永夜┃App",
+       "key": "小鸭",
+       "name": "👑小鸭看看┃App",
        "type": 3,
        "api": "csp_Xdai",
        "playerType": 2,
-      "jar": "https://raw.githubusercontent.com/Xueliang-CUI/18/refs/heads/main/fix260405.jar",
-      "ext": "7lj763gg0939790i413gjh9kk011jijiggll990k9li73l224k770ik0j10l502j2j9l798lhj778hh33g018h94k5j400kij3567j7gji97kkk4118421g03lll" 
+       "ext": "https://tw.xiaoyakankan.com/" 
      },
      {
       "key": "八天",
